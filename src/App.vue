@@ -60,6 +60,32 @@
         </div>
       </section>
 
+      <section id="gallery" class="gallery">
+        <div class="container">
+          <h2 class="section-title">Our Work</h2>
+          <p class="section-subtitle">See the transformation we can bring to your home</p>
+          
+          <div class="gallery-grid">
+            <div class="repair-item" v-for="(item, index) in repairs" :key="index">
+              <div class="repair-images">
+                <div class="image-container">
+                  <img :src="item.before" alt="Before repair" class="repair-image">
+                  <div class="image-label">Before</div>
+                </div>
+                <div class="image-container">
+                  <img :src="item.after" alt="After repair" alt="After repair" class="repair-image">
+                  <div class="image-label">After</div>
+                </div>
+              </div>
+              <div class="repair-details">
+                <h3>{{ item.title }}</h3>
+                <p>{{ item.description }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section id="contact" class="contact">
         <div class="container">
           <h2 class="section-title">Contact Us</h2>
@@ -145,6 +171,32 @@ export default {
         phone: '',
         message: ''
       }
+      repairs: [
+        {
+          title: 'Kitchen Cabinet Repair',
+          description: 'Fixed broken hinges and repainted for a fresh new look',
+          before: '/repair/kitchen-before.jpg',
+          after: '/repair/kitchen-after.jpg'
+        },
+        {
+          title: 'Bathroom Tile Replacement',
+          description: 'Replaced cracked tiles and regrouted for a waterproof finish',
+          before: '/repair/bathroom-before.jpg',
+          after: '/repair/bathroom-after.jpg'
+        },
+        {
+          title: 'Drywall Patch & Paint',
+          description: 'Repaired large hole and matched existing paint perfectly',
+          before: '/repair/wall-before.jpg',
+          after: '/repair/wall-after.jpg'
+        },
+        {
+          title: 'Deck Restoration',
+          description: 'Sanded, stained and sealed weathered deck boards',
+          before: '/repair/deck-before.jpg',
+          after: '/repair/deck-after.jpg'
+        }
+      ]
     }
   },
   methods: {
@@ -517,4 +569,93 @@ body {
     padding: 10px 20px;
   }
 }
+
+/* Gallery Section */
+.gallery {
+  padding: 80px 0;
+  background-color: var(--white);
+}
+
+.section-subtitle {
+  text-align: center;
+  margin-bottom: 40px;
+  color: var(--text-color);
+  font-size: 1.1rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 40px;
+}
+
+.repair-item {
+  background-color: var(--light-color);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.repair-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.repair-images {
+  display: flex;
+}
+
+.image-container {
+  position: relative;
+  flex: 1;
+}
+
+.repair-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.image-label {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.repair-details {
+  padding: 20px;
+}
+
+.repair-details h3 {
+  color: var(--secondary-color);
+  margin-bottom: 10px;
+}
+
+.repair-details p {
+  color: var(--text-color);
+  font-size: 0.95rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .repair-images {
+    flex-direction: column;
+  }
+  
+  .repair-image {
+    height: 200px;
+  }
+  
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 </style>
