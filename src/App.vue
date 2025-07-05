@@ -73,7 +73,7 @@
                   <div class="image-label">Before</div>
                 </div>
                 <div class="image-container">
-                  <img :src="item.after" alt="After repair" alt="After repair" class="repair-image">
+                  <img :src="item.after" alt="After repair" class="repair-image">
                   <div class="image-label">After</div>
                 </div>
               </div>
