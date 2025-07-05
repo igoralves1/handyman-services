@@ -175,26 +175,26 @@ export default {
         {
           title: 'Dine Room Repair',
           description: 'Ceiling repair and repainted for a fresh new look',
-          before: '/repair/dineroom1-before.jpeg',
-          after: '/repair/dineroom1-after.jpeg'
+          before: 'repair/dineroom1-before.jpeg',
+          after: 'repair/dineroom1-after.jpeg'
         },
         {
           title: 'Bathroom Tile Replacement',
           description: 'Replaced cracked tiles and regrouted for a waterproof finish',
-          before: '/repair/bathroom-before.jpg',
-          after: '/repair/bathroom-after.jpg'
+          before: 'repair/bathroom-before.jpeg',
+          after: 'repair/bathroom-after.jpeg'
         },
         {
           title: 'Drywall Patch & Paint',
           description: 'Repaired large hole and matched existing paint perfectly',
-          before: '/repair/wall-before.jpg',
-          after: '/repair/wall-after.jpg'
+          before: 'repair/wall-before.jpeg',
+          after: 'repair/wall-after.jpeg'
         },
         {
           title: 'Deck Restoration',
           description: 'Sanded, stained and sealed weathered deck boards',
-          before: '/repair/deck-before.jpg',
-          after: '/repair/deck-after.jpg'
+          before: 'repair/deck-before.jpeg',
+          after: 'repair/deck-after.jpeg'
         }
       ]
     }
