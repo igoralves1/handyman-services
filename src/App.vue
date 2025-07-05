@@ -170,13 +170,13 @@ export default {
         email: '',
         phone: '',
         message: ''
-      }
+      },
       repairs: [
         {
-          title: 'Kitchen Cabinet Repair',
-          description: 'Fixed broken hinges and repainted for a fresh new look',
-          before: '/repair/kitchen-before.jpg',
-          after: '/repair/kitchen-after.jpg'
+          title: 'Dine Room Repair',
+          description: 'Ceiling repair and repainted for a fresh new look',
+          before: '/repair/dineroom1-before.jpeg',
+          after: '/repair/dineroom1-after.jpeg'
         },
         {
           title: 'Bathroom Tile Replacement',
