@@ -28,3 +28,6 @@ coverage
 *.sw?
 
 *.tsbuildinfo
+
+# Separate repository: igoralves1/iot-aws-llc-website
+iot-aws-llc-website/
